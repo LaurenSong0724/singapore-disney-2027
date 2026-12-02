@@ -1,1 +1,1 @@
-V2 integration test. Upload index.html, manifest.json, icon.svg, sw.js to repository root. Settings > Pages > Deploy from a branch > main / root. Public repository: static guide is public; do not add private booking data. Offline read only. No live database test performed. No bundled fonts.
+V3 美術整合測試版。上傳全部檔案及 art 資料夾，覆蓋原檔。固定標題使用上傳的 Cinzel Decorative、Great Vibes、辰宇落晏（OFL 1.1）渲染成 PNG，不含字型檔。插畫為原創示意圖。保留 V2 資料 ID 與 Supabase 設定；未實測登入、同步及手機。完整實景攻略、即時匯率及行程排序仍待補。
