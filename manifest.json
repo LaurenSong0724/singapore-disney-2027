@@ -1,0 +1,1 @@
+{"name": "Once Upon Our Time", "short_name": "Our Time", "start_url": "./", "display": "standalone", "background_color": "#211831", "theme_color": "#211831", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]}

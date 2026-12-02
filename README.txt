@@ -1,0 +1,1 @@
+V2 integration test. Upload index.html, manifest.json, icon.svg, sw.js to repository root. Settings > Pages > Deploy from a branch > main / root. Public repository: static guide is public; do not add private booking data. Offline read only. No live database test performed. No bundled fonts.
