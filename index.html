@@ -49,7 +49,7 @@ function dayCard(id){let n=data[id];return tile(id)}
 function switchDay(id){if(!dayIds.includes(id)||id===stack.at(-1))return;++scrollRestoreVersion;if(dayIds.includes(stack.at(-1))){stack[stack.length-1]=id;scrollFrames[stack.length-1]=undefined}else{scrollFrames[stack.length-1]=rememberScroll();stack.push(id);scrollFrames.length=stack.length}render();scrollTo(0,0)}
 function render(){let id=stack.at(-1),n=data[id],h='';
  if(id==='home'){
- h=`<section class="cover-hero">${photo('merlion','hero-photo')}<div class="hero-overlay"><div class="anniv-mark">10<small> YEARS</small></div><div class="names">Lauren &amp; Patty</div><h1>Once Upon<br>Our Time</h1><p>屬於我們的十年童話</p><div class="trip-dates">11–19 JAN 2027 · SINGAPORE</div><div id="countdown" class="countdown"></div><button class="primary" onclick="go('days')">開啟童話旅程　›</button></div></section>
+ h=`<section class="cover-hero">${photo('merlion','hero-photo')}<div class="hero-overlay"><div class="anniv-mark">10<small> YEARS</small></div><div class="names">Lauren &amp; Patty</div><h1>Once Upon<br>Our Time</h1><p>屬於我們的十年童話</p><div class="trip-dates">11–19 JAN 2027 · SINGAPORE</div><div id="countdown" class="countdown"></div><button class="primary" onclick="go('days')">Start　›</button></div></section>
  <div class="section-heading"><h2>每日行程</h2><button class="textbutton" onclick="go('days')">查看全部 ›</button></div><div class="day-preview">${dayIds.map(dayCard).join('')}</div>
  <div class="section-heading"><h2>旅程攻略</h2></div><div class="grid">${n.children.map(tile).join('')}</div>`
  }else if(id==='days'){h=`<div class="page-heading"><h1>每日行程</h1><span>1/11 — 1/19</span></div><div class="days-grid">${dayIds.map(dayCard).join('')}</div>`
