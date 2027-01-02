@@ -1,4 +1,4 @@
-Once Upon Our Time — V5.13｜圖文旅遊手冊（2027-01-02）
+Once Upon Our Time — V5.15｜圖文旅遊手冊（2027-01-02）
 
 更新 GitHub Pages
 1. 先備份原 repository，保留原有其他自訂設定。
@@ -19,3 +19,8 @@ V5.11：新增工具頁新加坡 GST / eTRS 退稅資訊，移除電子旅行護
 V5.13：1/14–1/17 新增 42 個共用船上探索項目（七大主題區、表演、角色、遊樂設施、餐飲及購物），保留 Navigator、天氣和 SG Arrival Card，不預排日期或時間。完成後未完成清單自動隱藏該項，可展開已完成清單復原。船上探索清單可離線勾選，待有網路且原 Supabase 裝置已授權時自動同步；其他功能仍維持原同步規則。既有景點 ID、同步分類及資料庫設定不變。1/18 LUGGME 改為 T3 一樓 Arrival Hall，Coach Door 旁 McDonald’s 對面會面點；23:00 為目標取件時間，需在預約時指定並確認，非已預約。
 資料參考：使用者提供的 LUGGME 官網及船上主題、購物、活動截圖；Disney Cruise Line 主題區 https://disneycruise.disney.go.com/en-ca/ships/adventure/themed-areas/ 、表演 https://www.disney.sg/article-live-shows-to-discover-on-disney-adventure 、甲板資訊 https://wdwnt.com/2026/03/ship-layout-deck-plans-for-the-disney-adventure/ 、LUGGME https://luggme.biz/services-luggme-transfer.html 。活動時間及實際會面位置依 Navigator 或預約確認。
 驗證：本機 JS 測試沿用 V5.12 全套回歸，新增離線完成、後續日期隱藏、復原、重新同步、T3 取件與 SGAC 測試；未對正式 Supabase 讀寫。實際手機測試未進行。
+
+V5.14：1/11去程 CI755 和1/19回程 CI756 獨立攻略，保留舊有 flight ID（舊回程瀏覽紀錄會轉至 flight-return）。1/11新增15:00 URiDE 出發、台中國際機場與東海2站擇一取車、桃園 T1 還車導航；14:30為較保險的建議出發時間，並非實際交通預測。URiDE APP 核對站點/車格；未確認實際庫存或預約。1/12機場抵達攻略不顯示導航，Grab 與飯店導航放入獨立飯店攻略。固定航班、抵達、出發及預約活動不顯示完成按鈕，彈性行程保留完成及排序，移除內建行程改時間功能。攻略含內部導航時不顯示重複外層導航，Google Maps 直接開啟路線。恢復辰宇落雁體，保留原封面英文字。已完成本機回歸測試；未在實際手機或正式 GitHub Pages 上測試，未修改正式 Supabase。
+URiDE 站點參考：https://www.uridego.com.tw/detail/TaichungAirport 、https://www.uridego.com.tw/detail/TPENEWOPEN 、https://tcparking.taichung.gov.tw/ParkWeb/FileHandler.ashx?fileid=20520 （東海2站停車場登記；URiDE實際指定車位依 App）。
+
+V5.15：依確認，1/11 從家出發時間由15:00改為14:30，其餘行程及功能不變。
