@@ -1,4 +1,4 @@
-Once Upon Our Time — V5.15｜圖文旅遊手冊（2027-01-02）
+Once Upon Our Time — V5.16｜圖文旅遊手冊（2027-01-02）
 
 更新 GitHub Pages
 1. 先備份原 repository，保留原有其他自訂設定。
@@ -24,3 +24,6 @@ V5.14：1/11去程 CI755 和1/19回程 CI756 獨立攻略，保留舊有 flight 
 URiDE 站點參考：https://www.uridego.com.tw/detail/TaichungAirport 、https://www.uridego.com.tw/detail/TPENEWOPEN 、https://tcparking.taichung.gov.tw/ParkWeb/FileHandler.ashx?fileid=20520 （東海2站停車場登記；URiDE實際指定車位依 App）。
 
 V5.15：依確認，1/11 從家出發時間由15:00改為14:30，其餘行程及功能不變。
+
+V5.16：使用者確認台中機場 URiDE Google Maps 連結，維持 1/11 14:30 出門。辰宇落雁體只套用於 CJK、字形放大，英文/數字/SQL 改回易讀字體；攻略頂部不再顯示官方網站與整頁標記完成，日程外卡不顯示完成，保留內層清單勾選與排序。Google Maps 先開啟目的地（而非從台灣直接計算行車路線），HarbourFront 纜車站使用實際 Place ID。T3 Grab 詳列 L1 領行李、Arrival Pick-up 下 B1、Door 1–5、App 選門及等車。纜車兩線按序分組，刪除重覆子卡。USS 由85縮至39個項目，保留原有遊樂設施、商店及餐飲、地球先拍與使用者提供的可用表演、New York Minions 見面會；未提供場次的舊表演亦不排入主線。其餘角色見面和拍照景點隱藏，舊 ID 保留供相容；新 USS 排序 key 與舊版分開，未授權/離線時可直接上下排序，連線授權後同步。場次來自使用者提供 App，建議順序非實際預約；Express 排隊時間不保證，16:00 Bumble Beats 若延誤，18:00 與 Let It Snow 二擇一。無重複每卡園區地圖。官方參考：https://www.changiairport.com/en/at-changi/facilities-and-services-directory/designated-pick-up-points.html 、https://mountfaberleisure.com/attraction/singapore-cable-car/ 、https://www.rwsentosa.com/en/play/universal-studios-singapore/park-map 。
+驗證：本機 JS 全套回歸通過，新增離線排序與同步、舊版回程/隱藏攻略還原、T3 Grab、纜車站精確連結及使用者場次測試。未在實機或正式 GitHub Pages 部署測試，也未修改正式 Supabase。
