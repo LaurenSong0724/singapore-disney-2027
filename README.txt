@@ -1,4 +1,4 @@
-Once Upon Our Time — V5.17｜圖文旅遊手冊（2027-01-02）
+Once Upon Our Time — V5.19｜圖文旅遊手冊（2027-01-02）
 
 更新 GitHub Pages
 1. 先備份原 repository，保留原有其他自訂設定。
@@ -29,3 +29,9 @@ V5.16：使用者確認台中機場 URiDE Google Maps 連結，維持 1/11 14:30
 驗證：本機 JS 全套回歸通過，新增離線排序與同步、舊版回程/隱藏攻略還原、T3 Grab、纜車站精確連結及使用者場次測試。未在實機或正式 GitHub Pages 部署測試，也未修改正式 Supabase。
 
 V5.17：恢復 V5.15 原本英文與數字使用的字型、字級及封面 Start 按鈕樣式；單獨以 CJK unicode-range 將辰宇落雁體中文字形放大 140%，保留原非中文 fallback。V5.16 所有行程、功能、同步 key 不變。未在真實裝置確認字型顯示效果。
+
+V5.18：手機 720px 以下辰宇落雁體 CJK 字形由 140% 放大至 190%，桌機及英文數字原字型與字級維持 V5.17。已付款四筆門票（兩人合計 NT$15,282）整理到票券及預約管理，僅作靜態摘要，不自動新增 Supabase 記帳或預約資料；若部署公開 GitHub Pages，摘要價格仍可在 HTML 原始碼看到。待預約：1/18 LUGGME。未於實體手機驗證字型。
+
+V5.19：重整為原創童話書封面、單欄圖文卡片，手機左右滑動完成或跳過、拖曳把手排序、下方可復原；本機操作不依賴雲端，授權連線後同步既有 JSON 記錄。更新 URiDE 及亞坤精確連結、取車時間、纜車分段、樹洞捷徑、迪士尼展、登船隨身袋及退稅快捷入口。新增 59 張搜尋預覽圖，無法確認精確照片時明示區域參考圖，保留來源。原始圖文 https://lemonteaandchocolate.com/asia-zh/fort-canning-tree-tunnel-guide/ 、纜車 https://mountfaberleisure.com/attraction/singapore-cable-car/ 、迪士尼當期展 https://www.gardensbythebay.com.sg/gardenofwonder 。
+
+驗證：V5.19 本機模擬測試涵蓋未授權及離線的排序、左右滑狀態、復原、工具記帳／清單、已購票券、取車導航、樹洞、登船隨身袋、退稅與重新授權後同步。尚未在實際手機觸控或正式 Supabase/GitHub Pages 上測試。
