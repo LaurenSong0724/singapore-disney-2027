@@ -1,4 +1,4 @@
-Once Upon Our Time — V5.11｜圖文旅遊手冊（2026-12-28）
+Once Upon Our Time — V5.13｜圖文旅遊手冊（2027-01-02）
 
 更新 GitHub Pages
 1. 先備份原 repository，保留原有其他自訂設定。
@@ -15,3 +15,7 @@ V5 變更：首頁及景點大圖、25 張實景／美食照片、九天日期�
 驗證：原 V4.2 共492個資料項目均保留，新增3個不含活動時間軸的海上日期。本機 JavaScript 模擬既有 Supabase 讀寫及頁面渲染，檢查日期切換、完成標記、排序、改時間、清單、護照與搜尋；25張 JPG 可解碼，快取清單中的資源都存在。未對正式 Supabase 增刪改資料，未在真實手機或實際部署後進行驗證；請更新後以既有裝置試一次同步。Threads 貼文可讀取，影片因登入限制未能完整播放；改版使用釜山 V124 原始碼及貼文文字作參考。
 
 V5.11：新增工具頁新加坡 GST / eTRS 退稅資訊，移除電子旅行護照、紀念票券及其 art/ 圖檔。舊 GitHub 專案的 art/ 資料夾已不再使用，可自行刪除。舊 Supabase 蓋章紀錄不刪除，其他同步資料維持原狀。
+
+V5.13：1/14–1/17 新增 42 個共用船上探索項目（七大主題區、表演、角色、遊樂設施、餐飲及購物），保留 Navigator、天氣和 SG Arrival Card，不預排日期或時間。完成後未完成清單自動隱藏該項，可展開已完成清單復原。船上探索清單可離線勾選，待有網路且原 Supabase 裝置已授權時自動同步；其他功能仍維持原同步規則。既有景點 ID、同步分類及資料庫設定不變。1/18 LUGGME 改為 T3 一樓 Arrival Hall，Coach Door 旁 McDonald’s 對面會面點；23:00 為目標取件時間，需在預約時指定並確認，非已預約。
+資料參考：使用者提供的 LUGGME 官網及船上主題、購物、活動截圖；Disney Cruise Line 主題區 https://disneycruise.disney.go.com/en-ca/ships/adventure/themed-areas/ 、表演 https://www.disney.sg/article-live-shows-to-discover-on-disney-adventure 、甲板資訊 https://wdwnt.com/2026/03/ship-layout-deck-plans-for-the-disney-adventure/ 、LUGGME https://luggme.biz/services-luggme-transfer.html 。活動時間及實際會面位置依 Navigator 或預約確認。
+驗證：本機 JS 測試沿用 V5.12 全套回歸，新增離線完成、後續日期隱藏、復原、重新同步、T3 取件與 SGAC 測試；未對正式 Supabase 讀寫。實際手機測試未進行。
